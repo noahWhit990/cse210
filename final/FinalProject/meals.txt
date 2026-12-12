@@ -1,0 +1,1 @@
+omelet|C,eggs,2;M,milk,0.25,cupM,cheese,0.5,cup|cook them good

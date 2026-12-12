@@ -1,18 +1,23 @@
-public class Ingredient
+public abstract class Ingredient
 {
-    private string _name;
-    private double _quantity;
-    private string _unit;
+    protected string _name;
+    protected double _quantity;
 
-    public Ingredient(string name, double quantity, string unit)
+    public Ingredient(string name, double quantity)
     {
         _name = name;
         _quantity = quantity;
-        _unit = unit;
     }
 
-    public void DisplayIngredient()
+    public abstract void DisplayIngredient();
+
+    public string GetName()
     {
-        Console.WriteLine($"{_quantity} {_unit}s of {_name}");
+        return _name;
+    }
+
+    public double GetQuantity()
+    {
+        return _quantity;
     }
 }

@@ -14,7 +14,7 @@ public class MealCollection
         foreach(Meal meal in _meals)
         {
             i++;
-            Console.WriteLine($"{i}) {meal.DisplayRecipe}");
+            Console.Write($"{i}) {meal.GetName()}");
         }
 
         Console.Write($"Which meal do you want to remove? ");
@@ -24,10 +24,17 @@ public class MealCollection
 
     public void DisplayMeals()
     {
+        int i = 0;
         foreach(Meal meal in _meals)
         {
-            meal.DisplayRecipe();
+            i++;
+            Console.WriteLine($"{i}) {meal.GetName()}");
         }
+    }
+
+    public Meal GetMeal(int index)
+    {
+        return _meals[index];
     }
 
     public List<Meal> GetMeals()
